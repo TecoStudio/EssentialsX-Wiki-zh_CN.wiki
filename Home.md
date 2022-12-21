@@ -1,6 +1,6 @@
 # 欢迎来到 EssentialsX 中文文档
 
-<center>![EssentialsX](https://github.com/LYOfficial/EssentialsX-Wiki-zh_CN/blob/master/images/EssentialsX.png?raw=true)</center>
+![EssentialsX](https://github.com/LYOfficial/EssentialsX-Wiki-zh_CN/blob/master/images/EssentialsX.png?raw=true)
 
 * Code 页面将保留英文版 Wiki 原文，Wiki 页面将展示中文文档。
 * 原 Wiki：https://essentialsx.net/wiki/Home.html
@@ -33,7 +33,7 @@
 [2.4 - EssentialsX Discord 安装指南](https://github.com/LYOfficial/EssentialsX-Wiki-zh_CN/wiki/2.4---EssentialsX-Discord%E5%AE%89%E8%A3%85%E6%8C%87%E5%8D%97)
 
 ## 3.使用
-[3.1 - 签名教程](https://github.com/LYOfficial/EssentialsX-Wiki-zh_CN/wiki/3.1---%E7%AD%BE%E5%90%8D%E6%95%99%E7%A8%8B)
+[3.1 - 告示教程](https://github.com/LYOfficial/EssentialsX-Wiki-zh_CN/wiki/3.1---%E7%AD%BE%E5%90%8D%E6%95%99%E7%A8%8B)
 
 [3.2 - BannerMeta](https://github.com/LYOfficial/EssentialsX-Wiki-zh_CN/wiki/3.2---BannerMeta)
 
